@@ -1,0 +1,67 @@
+# AutoMate Browser .gitignore
+
+# Chromium build directories
+chromium-build/chromium/
+chromium-build/depot_tools/
+out/
+build/
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.dylib
+automate_demo
+chrome
+AutoMate
+
+# Build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.ninja
+*.stamp
+*.d
+gen/
+obj/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+core
+*.core
+
+# Credentials and secrets
+*.key
+*.pem
+*.p12
+config/secrets/
+.env
+
+# Platform specific
+# Linux
+*.deb
+*.rpm
+# Windows
+*.msi
+# macOS
+*.dmg
+*.app
+
+# Development files
+debug/
+test_output/
+*.test
